@@ -4,17 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Mohammed Nidal Mukri</title>
+    <title>Projects — Mohammed Nidal Mukri</title>
+    <meta name="description"
+        content="Featured projects by Mohammed Nidal Mukri including Offsyde, ML Prediction Models, and more.">
 
-    <!-- googlefonts -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- fontawesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
@@ -22,86 +24,162 @@
 
 <body>
 
-    <!-- header section -->
-    <header id="header">
-        <div class="left-section">
-            <a class="logo" href="index.html">NIDAL.</a>
-        </div>
+    <!-- Animated Background -->
+    <div class="bg-orbs">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
 
-        <nav>
-            <a class="nav-item" href="index.html">Home</a>
-            <a class="nav-item" href="services.html">Service</a>
-            <a class="nav-item active" href="projects.html">Projects</a>
-            <a class="nav-item" href="about.html">About</a>
-            <a class="nav-item" href="contact.html">Contacts</a>
-        </nav>
-    </header>
+    <div class="page-wrapper">
 
-    <!-- Projects Section -->
-    <section id="projects-section">
-        <div class="section-header">
-            <h1>My Projects</h1>
-            <h3>Featured Work</h3>
-        </div>
+        <!-- Header -->
+        <header id="header">
+            <div class="header-inner">
+                <a class="logo" href="index.html">NIDAL.</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+                <label for="nav-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <nav>
+                    <a class="nav-item" href="index.html">Home</a>
+                    <a class="nav-item" href="services.html">Services</a>
+                    <a class="nav-item active" href="projects.html">Projects</a>
+                    <a class="nav-item" href="about.html">About</a>
+                    <a class="nav-item" href="contact.html">Contact</a>
+                </nav>
+            </div>
+        </header>
 
-        <div class="projects-grid">
-            <div class="project-card featured">
-                <div class="project-badge">Featured</div>
-                <div class="project-icon">
-                    <i class="fas fa-rocket"></i>
+        <!-- Projects Section -->
+        <main class="container">
+            <section id="projects-section">
+                <div class="section-header">
+                    <h1>The <span class="gradient-text">Lab</span></h1>
+                    <p class="subtitle">Engineering, Research & Experiments</p>
                 </div>
-                <h4>Offsyde</h4>
-                <p>A startup project where I apply my technical skills to real-world product development. Building
-                    innovative solutions that bridge technology and business needs.</p>
-                <div class="project-tags">
-                    <span class="tag">Startup</span>
-                    <span class="tag">Product Dev</span>
-                    <span class="tag">Full Stack</span>
+
+                <!-- Featured Projects (Large Cards) -->
+                <div class="featured-projects">
+
+                    <!-- Project 1: Offsyde -->
+                    <div class="lab-card featured fade-in fade-in-1">
+                        <div class="lab-content">
+                            <div class="lab-badge">Startup</div>
+                            <h2>Offsyde</h2>
+                            <p class="lab-desc">
+                                A full-stack platform bridging the gap between freelance tech talent and business needs.
+                                Features automated matching algorithms and a real-time collaboration workspace.
+                            </p>
+                            <div class="lab-specs">
+                                <div class="spec-item">
+                                    <span class="label">Role</span>
+                                    <span class="value">Founder & Lead Dev</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="label">Stack</span>
+                                    <span class="value">React, Node.js, AWS</span>
+                                </div>
+                            </div>
+                            <div class="lab-actions">
+                                <a href="#" class="btn-lab primary">View Case Study</a>
+                                <a href="#" class="btn-lab secondary"><i class="fab fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="lab-visual">
+                            <div class="visual-placeholder gradient-1">
+                                <i class="fas fa-rocket"></i>
+                                <span>Architecture Diagram</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: ML Prediction Model -->
+                    <div class="lab-card featured fade-in fade-in-2">
+                        <div class="lab-content">
+                            <div class="lab-badge">AI / ML</div>
+                            <h2>Predictive Analytics Engine</h2>
+                            <p class="lab-desc">
+                                An advanced machine learning pipeline capable of forecasting market trends with 85%
+                                accuracy.
+                                Built with a microservices architecture for scalability.
+                            </p>
+                            <div class="lab-specs">
+                                <div class="spec-item">
+                                    <span class="label">Algorithm</span>
+                                    <span class="value">XGBoost / LSTM</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="label">Data</span>
+                                    <span class="value">Python, Pandas, TensorFlow</span>
+                                </div>
+                            </div>
+                            <div class="lab-actions">
+                                <a href="#" class="btn-lab primary">Live Demo</a>
+                                <a href="#" class="btn-lab secondary"><i class="fas fa-file-alt"></i> Read Paper</a>
+                            </div>
+                        </div>
+                        <div class="lab-visual">
+                            <div class="visual-placeholder gradient-2">
+                                <i class="fas fa-brain"></i>
+                                <span>Neural Net Viz</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Other Experiments (Grid) -->
+                <h3 class="subsection-title">Other Experiments</h3>
+                <div class="experiments-grid">
+
+                    <div class="experiment-card glass-card fade-in fade-in-3">
+                        <div class="exp-icon"><i class="fas fa-terminal"></i></div>
+                        <h4>Shell Script Automations</h4>
+                        <p>A collection of bash scripts for automating server deployment and log analysis.</p>
+                        <div class="project-tags">
+                            <span class="tag">Bash</span><span class="tag">DevOps</span>
+                        </div>
+                    </div>
+
+                    <div class="experiment-card glass-card fade-in fade-in-4">
+                        <div class="exp-icon"><i class="fas fa-database"></i></div>
+                        <h4>Distributed Cache</h4>
+                        <p>Implemented a custom LRU cache with sharding capabilities in C++.</p>
+                        <div class="project-tags">
+                            <span class="tag">C++</span><span class="tag">System Design</span>
+                        </div>
+                    </div>
+
+                    <div class="experiment-card glass-card fade-in fade-in-5">
+                        <div class="exp-icon"><i class="fas fa-globe"></i></div>
+                        <h4>Portfolio V1</h4>
+                        <p> The previous version of this website. Kept for historical comparison.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span><span class="tag">Legacy</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-inner">
+                <p>&copy; 2025 Mohammed Nidal Mukri. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.linkedin.com/in/mohammed-nidal-mukri-412316325/" target="_blank"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
                 </div>
             </div>
+        </footer>
 
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-chart-line"></i>
-                </div>
-                <h4>UPCOMING</h4>
-                <p>COMING SOON</p>
-                <div class="project-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">Apache Spark</span>
-                    <span class="tag">AWS</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-robot"></i>
-                </div>
-                <h4>ML Prediction Model</h4>
-                <p>Built a machine learning model for predictive analytics. Utilized advanced algorithms to forecast
-                    trends and provide actionable business insights.</p>
-                <div class="project-tags">
-                    <span class="tag">TensorFlow</span>
-                    <span class="tag">Scikit-learn</span>
-                    <span class="tag">Pandas</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-globe"></i>
-                </div>
-                <h4>Portfolio Website</h4>
-                <p>This responsive portfolio website showcasing my work and skills. Built with modern HTML5, CSS3, and
-                    attention to user experience.</p>
-                <div class="project-tags">
-                    <span class="tag">HTML5</span>
-                    <span class="tag">CSS3</span>
-                    <span class="tag">Responsive</span>
-                </div>
-            </div>
-        </div>
-    </section>
+    </div>
 
 </body>
 

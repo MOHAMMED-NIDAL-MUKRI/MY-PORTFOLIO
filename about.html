@@ -4,17 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Mohammed Nidal Mukri</title>
+    <title>About — Mohammed Nidal Mukri</title>
+    <meta name="description"
+        content="Learn about Mohammed Nidal Mukri — his skills, education, and career goals in Data Engineering and AI.">
 
-    <!-- googlefonts -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- fontawesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
@@ -22,100 +24,161 @@
 
 <body>
 
-    <!-- header section -->
-    <header id="header">
-        <div class="left-section">
-            <a class="logo" href="index.html">NIDAL.</a>
-        </div>
+    <!-- Animated Background -->
+    <div class="bg-orbs">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
 
-        <nav>
-            <a class="nav-item" href="index.html">Home</a>
-            <a class="nav-item" href="services.html">Service</a>
-            <a class="nav-item" href="projects.html">Projects</a>
-            <a class="nav-item active" href="about.html">About</a>
-            <a class="nav-item" href="contact.html">Contacts</a>
-        </nav>
-    </header>
+    <div class="page-wrapper">
 
-    <!-- About Section -->
-    <section id="about-section">
-        <div class="section-header">
-            <h1>About Me</h1>
-            <h3>Get To Know Me Better</h3>
-        </div>
-
-        <div class="about-content">
-            <div class="about-text">
-                <h4>Who I Am</h4>
-                <p>I am Mohammed Nidal Mukri, a Computer Science Engineering student driven by the intersection of
-                    scalable technology and business innovation. With a strong foundation in hardware and software
-                    systems, I am currently focused on building robust data architectures and exploring AI applications.
-                </p>
-
-                <p>As the founder of Offsyde, I apply my technical skills to real-world product development. My
-                    long-term vision is to bridge the gap between technical execution and strategic leadership, evolving
-                    from an AI Architect into an entrepreneur.</p>
+        <!-- Header -->
+        <header id="header">
+            <div class="header-inner">
+                <a class="logo" href="index.html">NIDAL.</a>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+                <label for="nav-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <nav>
+                    <a class="nav-item" href="index.html">Home</a>
+                    <a class="nav-item" href="services.html">Services</a>
+                    <a class="nav-item" href="projects.html">Projects</a>
+                    <a class="nav-item active" href="about.html">About</a>
+                    <a class="nav-item" href="contact.html">Contact</a>
+                </nav>
             </div>
+        </header>
 
-            <div class="skills-section">
-                <h4>Technical Skills</h4>
-                <div class="skills-grid">
-                    <div class="skill-item">
-                        <i class="fab fa-python"></i>
-                        <span>Python</span>
+        <!-- About Section -->
+        <main class="container">
+            <section id="about-section">
+                <div class="section-header">
+                    <h1>About <span class="gradient-text">Me</span></h1>
+                    <p class="subtitle">Get To Know Me Better</p>
+                </div>
+
+                <div class="about-content">
+
+                    <!-- Who I Am -->
+                    <div class="about-block fade-in fade-in-1">
+                        <h4><span class="icon"><i class="fas fa-user"></i></span> Who I Am</h4>
+                        <p>I am Mohammed Nidal Mukri, a Computer Science Engineering student driven by the intersection
+                            of scalable technology and business innovation. With a strong foundation in hardware and
+                            software systems, I am currently focused on building robust data architectures and exploring
+                            AI applications.</p>
+                        <p>As the founder of Offsyde, I apply my technical skills to real-world product development. My
+                            long-term vision is to bridge the gap between technical execution and strategic leadership,
+                            evolving from an AI Architect into an entrepreneur.</p>
                     </div>
-                    <div class="skill-item">
-                        <i class="fas fa-database"></i>
-                        <span>SQL</span>
+
+                    <!-- Technical Skills -->
+                    <div class="about-block fade-in fade-in-2">
+                        <h4><span class="icon"><i class="fas fa-code"></i></span> Technical Skills</h4>
+                        <div class="skills-list">
+                            <div class="skill-row">
+                                <div class="skill-label"><span>Python</span><span>85%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>SQL & Databases</span><span>80%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>HTML5 & CSS3</span><span>90%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>JavaScript</span><span>70%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>Git & Version Control</span><span>75%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>AWS Cloud</span><span>60%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:60%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-label"><span>Machine Learning</span><span>65%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="width:65%"></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="skill-item">
-                        <i class="fab fa-html5"></i>
-                        <span>HTML5</span>
+
+                    <!-- Education -->
+                    <div class="about-block fade-in fade-in-3">
+                        <h4><span class="icon"><i class="fas fa-graduation-cap"></i></span> Education</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h5>Bachelor of Engineering — Computer Science</h5>
+                                <div class="timeline-meta">Currently Pursuing</div>
+                                <p>Focus on Data Engineering and Artificial Intelligence. Building a strong foundation
+                                    in algorithms, data structures, and scalable systems.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="skill-item">
-                        <i class="fab fa-css3-alt"></i>
-                        <span>CSS3</span>
+
+                    <!-- Career Goals -->
+                    <div class="about-block fade-in fade-in-4">
+                        <h4><span class="icon"><i class="fas fa-bullseye"></i></span> Career Goals</h4>
+                        <div class="goals-grid">
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-microchip"></i></div>
+                                <p>Become a leading AI Architect designing intelligent, scalable systems.</p>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-rocket"></i></div>
+                                <p>Transition into entrepreneurship, creating technology solutions that make a
+                                    meaningful impact.</p>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-chart-line"></i></div>
+                                <p>Leverage data to solve complex problems across industries.</p>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-icon"><i class="fas fa-handshake"></i></div>
+                                <p>Bridge the gap between technical execution and strategic business leadership.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="skill-item">
-                        <i class="fab fa-js"></i>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-git-alt"></i>
-                        <span>Git</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-aws"></i>
-                        <span>AWS</span>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-brain"></i>
-                        <span>Machine Learning</span>
-                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-inner">
+                <p>&copy; 2025 Mohammed Nidal Mukri. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.linkedin.com/in/mohammed-nidal-mukri-412316325/" target="_blank"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
                 </div>
             </div>
+        </footer>
 
-            <div class="education-section">
-                <h4>Education</h4>
-                <div class="education-item">
-                    <div class="edu-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="edu-details">
-                        <h5>Bachelor of Engineering - Computer Science</h5>
-                        <p>Currently pursuing my degree with focus on Data Engineering and AI</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="goals-section">
-                <h4>Career Goals</h4>
-                <p>I am passionate about leveraging data to solve complex problems and am always ready to adapt to new
-                    opportunities in the tech landscape. My goal is to become a leading AI Architect and eventually
-                    transition into entrepreneurship, creating technology solutions that make a meaningful impact.</p>
-            </div>
-        </div>
-    </section>
+    </div>
 
 </body>
 

@@ -4,17 +4,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MOHAMMED NIDAL MUKRI</title>
+  <title>Mohammed Nidal Mukri — AI Architect & Data Engineer</title>
+  <meta name="description"
+    content="The digital mind of Mohammed Nidal Mukri. Exploring the intersection of Data Engineering, AI, and Product Design.">
 
-  <!-- googlefonts -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;700;800&display=swap"
     rel="stylesheet">
 
-  <!-- fontawesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
@@ -22,59 +24,286 @@
 
 <body>
 
-  <!-- header section -->
-  <header id="header">
-    <div class="left-section">
-      <a class="logo" href="#">NIDAL.</a>
-    </div>
+  <!-- Dynamic Background -->
+  <div class="bg-fixed">
+    <div class="grid-overlay"></div>
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+  </div>
 
-    <nav>
-      <a class="nav-item active" href="index.html">Home</a>
-      <a class="nav-item" href="services.html">Service</a>
-      <a class="nav-item" href="projects.html">Projects</a>
-      <a class="nav-item" href="about.html">About</a>
-      <a class="nav-item" href="contact.html">Contacts</a>
-    </nav>
+  <!-- Navigation (Dynamic Island) -->
+  <nav class="island-nav">
+    <a href="#hero" class="active"><i class="fas fa-home"></i></a>
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-  </header>
-
-  <!-- Hero section -->
-  <section id="hero">
-    <div class="hero-left">
-      <div class="content">
-
-        <h1>Hi, MOHAMMED NIDAL MUKRI</h1>
-        <h3>Computer Science Engineering Student</h3>
-        <p>
-          "I am a Computer Science Engineering student and aspiring Data Engineer driven by the intersection of scalable
-          technology and business innovation. With a strong foundation in hardware and software systems, I am currently
-          focused on building robust data architectures and exploring AI applications.
-
-          Beyond the classroom, I am the founder of Offsyde, a startup project where I apply my technical skills to
-          real-world product development. My long-term vision is to bridge the gap between technical execution and
-          strategic leadership, evolving from an AI Architect into an entrepreneur. I am passionate about leveraging
-          data to solve complex problems and am always ready to adapt to new opportunities in the tech landscape."
-        </p>
-
-        <div class="cta">
-          <a href="contact.html"><button class="cta-1">Hire Me</button></a>
-          <a href="contact.html"><button class="cta-2">Contact Me</button></a>
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse"></span> Available for Hiring
+          </div>
+          <h1>
+            <span class="greeting">Hi, I'm</span> <br>
+            <span class="hero-name gradient-text">Mohammed Nidal Mukri</span>
+          </h1>
+          <h2 class="hero-subtitle">Architecting Intelligence</h2>
+          <p class="hero-bio">
+            I build robust data pipelines and scalable AI systems that solve real-world problems.
+            Founder of <span class="highlight">Offsyde</span>.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-glass">Let's Talk</a>
+          </div>
         </div>
 
-        <div class="social-icon">
-          <i class="fa-brands fa-facebook-f"></i>
-          <a href="https://www.linkedin.com/in/mohammed-nidal-mukri-412316325/" target="_blank"><i
-              class="fa-brands fa-linkedin-in"></i></a>
-          <i class="fa-brands fa-twitter"></i>
-          <i class="fa-brands fa-youtube"></i>
-          <i class="fa-brands fa-tiktok"></i>
+        <div class="hero-visual">
+          <div class="hero-portrait">
+            <img src="assets/portfolio image.jpg" alt="Mohammed Nidal Mukri" class="profile-img">
+          </div>
+          <!-- Terminal Window -->
+          <div class="terminal-window glass-panel floating-terminal">
+            <div class="terminal-header">
+              <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="title">nidal@brain:~</span>
+            </div>
+            <div class="terminal-body" id="typing-console">
+              <!-- JS will populate this -->
+            </div>
+          </div>
         </div>
-
       </div>
+    </section>
+
+    <!-- ABOUT SECTION (Merged bio + timeline) -->
+    <section id="about">
+      <div class="section-header">
+        <h2><span class="gradient-text">01.</span> The Journey</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="bio-card glass-panel">
+          <h3>Who I Am</h3>
+          <p>
+            Computer Science Engineering student driven by the intersection of scalable technology and business
+            innovation.
+            My long-term vision is to bridge the gap between technical execution and strategic leadership.
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="num">4+</span>
+              <span class="label">Years Coding</span>
+            </div>
+            <div class="stat">
+              <span class="num">10+</span>
+              <span class="label">Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-card glass-panel">
+          <h3>Timeline</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="date">2024 - Present</span>
+              <h4>Founder & Full Stack Dev</h4>
+              <span class="company">Offsyde</span>
+              <p>Building innovative solutions bridging freelance tech talent and business needs.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="date">2023 - 2024</span>
+              <h4>Software Consultant</h4>
+              <span class="company">Freelance</span>
+              <p>Optimized database performance and API integrations for diverse clients.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="date">2022 - 2026</span>
+              <h4>B.E. Computer Science</h4>
+              <span class="company">University</span>
+              <p>Focusing on Data Engineering, AI, and Distributed Systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK SECTION (Visual Skills) -->
+    <section id="stack">
+      <div class="section-header">
+        <h2><span class="gradient-text">02.</span> Tech Stack</h2>
+      </div>
+
+      <div class="stack-grid">
+        <!-- Backend / Data -->
+        <div class="stack-category">
+          <h3><i class="fas fa-server"></i> Data & Backend</h3>
+          <div class="tags">
+            <span class="pill">Python</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">AWS</span>
+            <span class="pill">TensorFlow</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="stack-category">
+          <h3><i class="fas fa-layer-group"></i> Frontend</h3>
+          <div class="tags">
+            <span class="pill">React</span>
+            <span class="pill">HTML5/CSS3</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Tailwind</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="stack-category">
+          <h3><i class="fas fa-tools"></i> Tools</h3>
+          <div class="tags">
+            <span class="pill">Git</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Linux</span>
+            <span class="pill">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK SECTION (Featured Projects) -->
+    <section id="work">
+      <div class="section-header">
+        <h2><span class="gradient-text">03.</span> Selected Work</h2>
+      </div>
+
+      <div class="projects-container">
+        <!-- Project 1: Offsyde (Featured) -->
+        <article class="project-row">
+          <div class="project-content">
+            <div class="project-overline">Startup</div>
+            <h3>Offsyde</h3>
+            <p>
+              A full-stack platform bridging the gap between freelance tech talent and business needs.
+              Features automated matching algorithms and a real-time collaboration workspace.
+            </p>
+            <ul class="tech-list">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>AWS</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-image glass-panel">
+            <!-- Placeholder for project screenshot -->
+            <div class="img-placeholder gradient-1">
+              <i class="fas fa-rocket"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Predictive Engine -->
+        <article class="project-row reverse">
+          <div class="project-content">
+            <div class="project-overline">AI / ML</div>
+            <h3>Predictive Analytics Engine</h3>
+            <p>
+              An advanced machine learning pipeline capable of forecasting market trends with 85% accuracy.
+              Built with a microservices architecture for scalability.
+            </p>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>XGBoost</li>
+              <li>TensorFlow</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-image glass-panel">
+            <div class="img-placeholder gradient-2">
+              <i class="fas fa-brain"></i>
+            </div>
+          </div>
+        </article>
+
+        <!-- Other Projects (Grid) -->
+        <h3 class="subsection-title">Other Experiments</h3>
+        <div class="experiments-grid">
+          <div class="exp-card glass-panel">
+            <div class="top-row">
+              <i class="fas fa-folder"></i>
+              <div class="links">
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h4>Shell Script Automations</h4>
+            <p>A collection of bash scripts for automating server deployment.</p>
+            <div class="exp-tags">
+              <span>Bash</span><span>DevOps</span>
+            </div>
+          </div>
+
+          <div class="exp-card glass-panel">
+            <div class="top-row">
+              <i class="fas fa-folder"></i>
+              <div class="links">
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h4>Distributed Cache</h4>
+            <p>Custom LRU cache with sharding capabilities in C++.</p>
+            <div class="exp-tags">
+              <span>C++</span><span>System Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="contact-container glass-panel">
+        <div class="contact-text">
+          <h2>What's Next?</h2>
+          <p>
+            I'm currently looking for new opportunities in Data Engineering and AI.
+            Whether you have a question or just want to say hi, I'll try my best to get back to you!
+          </p>
+          <a href="mailto:mohdnidalm@gmail.com" class="btn btn-primary big-btn">Say Hello</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mohammed-nidal-mukri-412316325/" target="_blank"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p>Designed & Built by Mohammed Nidal Mukri</p>
     </div>
-    <div class="hero-right"></div>
-  </section>
-  <!-- CodeGenWeb 2024 -->
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 
 </html>

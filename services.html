@@ -4,17 +4,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Services - Mohammed Nidal Mukri</title>
+  <title>Services — Mohammed Nidal Mukri</title>
+  <meta name="description"
+    content="Data Engineering, AI/ML, Web Development, and Technical Consulting services by Mohammed Nidal Mukri.">
 
-  <!-- googlefonts -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap"
     rel="stylesheet">
 
-  <!-- fontawesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
@@ -22,62 +24,93 @@
 
 <body>
 
-  <!-- header section -->
-  <header id="header">
-    <div class="left-section">
-      <a class="logo" href="index.html">NIDAL.</a>
-    </div>
+  <!-- Animated Background -->
+  <div class="bg-orbs">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="orb"></div>
+  </div>
 
-    <nav>
-      <a class="nav-item" href="index.html">Home</a>
-      <a class="nav-item active" href="services.html">Service</a>
-      <a class="nav-item" href="projects.html">Projects</a>
-      <a class="nav-item" href="about.html">About</a>
-      <a class="nav-item" href="contact.html">Contacts</a>
-    </nav>
-  </header>
+  <div class="page-wrapper">
 
-  <!-- Services Section -->
-  <section id="services-section">
-    <div class="section-header">
-      <h1>My Services</h1>
-      <h3>What I Can Do For You</h3>
-    </div>
-
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-icon">
-          <i class="fas fa-database"></i>
-        </div>
-        <h4>Data Engineering</h4>
-        <p>Building robust, scalable data pipelines and architectures. ETL processes, data warehousing, and real-time data streaming solutions tailored to your business needs.</p>
+    <!-- Header -->
+    <header id="header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">NIDAL.</a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+        <label for="nav-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <nav>
+          <a class="nav-item" href="index.html">Home</a>
+          <a class="nav-item active" href="services.html">Services</a>
+          <a class="nav-item" href="projects.html">Projects</a>
+          <a class="nav-item" href="about.html">About</a>
+          <a class="nav-item" href="contact.html">Contact</a>
+        </nav>
       </div>
+    </header>
 
-      <div class="service-card">
-        <div class="service-icon">
-          <i class="fas fa-brain"></i>
+    <!-- Services Section -->
+    <main class="container">
+      <section id="services-section">
+        <div class="section-header">
+          <h1>My <span class="gradient-text">Services</span></h1>
+          <p class="subtitle">What I Can Do For You</p>
         </div>
-        <h4>AI & Machine Learning</h4>
-        <p>Developing intelligent solutions using cutting-edge AI technologies. From predictive analytics to natural language processing, I bring data to life.</p>
-      </div>
 
-      <div class="service-card">
-        <div class="service-icon">
-          <i class="fas fa-code"></i>
-        </div>
-        <h4>Web Development</h4>
-        <p>Creating modern, responsive websites and web applications. Clean code, intuitive user interfaces, and seamless user experiences.</p>
-      </div>
+        <div class="services-grid">
+          <div class="glass-card service-card fade-in fade-in-1">
+            <div class="service-number">01</div>
+            <div class="service-icon"><i class="fas fa-database"></i></div>
+            <h4>Data Engineering</h4>
+            <p>Building robust, scalable data pipelines and architectures. ETL processes, data warehousing, and
+              real-time data streaming solutions tailored to your business needs.</p>
+          </div>
 
-      <div class="service-card">
-        <div class="service-icon">
-          <i class="fas fa-lightbulb"></i>
+          <div class="glass-card service-card fade-in fade-in-2">
+            <div class="service-number">02</div>
+            <div class="service-icon"><i class="fas fa-brain"></i></div>
+            <h4>AI & Machine Learning</h4>
+            <p>Developing intelligent solutions using cutting-edge AI technologies. From predictive analytics to natural
+              language processing, I bring data to life.</p>
+          </div>
+
+          <div class="glass-card service-card fade-in fade-in-3">
+            <div class="service-number">03</div>
+            <div class="service-icon"><i class="fas fa-code"></i></div>
+            <h4>Web Development</h4>
+            <p>Creating modern, responsive websites and web applications. Clean code, intuitive user interfaces, and
+              seamless user experiences.</p>
+          </div>
+
+          <div class="glass-card service-card fade-in fade-in-4">
+            <div class="service-number">04</div>
+            <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+            <h4>Technical Consulting</h4>
+            <p>Strategic technology guidance for startups and businesses. From architecture decisions to technology
+              stack selection, I help you make informed choices.</p>
+          </div>
         </div>
-        <h4>Technical Consulting</h4>
-        <p>Strategic technology guidance for startups and businesses. From architecture decisions to technology stack selection, I help you make informed choices.</p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-inner">
+        <p>&copy; 2025 Mohammed Nidal Mukri. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/in/mohammed-nidal-mukri-412316325/" target="_blank" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
       </div>
-    </div>
-  </section>
+    </footer>
+
+  </div>
 
 </body>
 
